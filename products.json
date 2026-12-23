@@ -9,28 +9,48 @@
     "shot": "capture.png",
     "shotAlt": "Grabwell Capture's Getting Started window with its four shortcuts",
     "sections": [
-      {"title": "Screenshots", "items": [
-        "Copied and saved in one step, with no five-second wait.",
-        "Areas with a magnifier and snapping, single windows, the whole screen, scrolling pages and whole web pages.",
-        "All-in-One: choose an area, then screenshot, copy its text, pin or record it.",
-        "A capture history you can search, including the words inside your screenshots."]},
-      {"title": "Edit and share", "items": [
-        "Arrows, boxes, text, numbered steps, blur, spotlight and crop, every mark still editable.",
-        "Backgrounds, rounded corners and exact sizes for social posts.",
-        "Hide e-mail addresses, card numbers, keys and passwords in one click.",
-        "Pin pictures on top, pick colours, measure, make QR codes."]},
-      {"title": "Text grab", "items": [
-        "Reads text, QR codes and barcodes on your Mac, with no internet needed.",
-        "Keep line breaks, join into paragraphs or put it all on one line.",
-        "From the screen, a picture file, the clipboard or a frame of a recording."]},
-      {"title": "Recording", "items": [
-        "Small files from the start, and Shrink a Video for the ones you already have.",
-        "Pause, restart and crash-safe files; GIFs and sound-only recordings.",
-        "Camera bubble, click ripples, keys shown, drawing on screen.",
-        "An editor to trim, cut, speed up and zoom in automatically where you clicked."]},
-      {"title": "Automation", "items": [
-        "grabwell-capture:// links for scripts and Shortcuts.",
-        "Uploads to your own services (ShareX .sxcu files work) or S3-compatible storage, only when you set them up."]}
+      {
+        "title": "Screenshots",
+        "items": [
+          "Copied and saved in one step, with no five-second wait.",
+          "Areas with a magnifier and snapping, single windows, the whole screen, scrolling pages and whole web pages.",
+          "All-in-One: choose an area, then screenshot, copy its text, pin or record it.",
+          "A capture history you can search, including the words inside your screenshots."
+        ]
+      },
+      {
+        "title": "Edit and share",
+        "items": [
+          "Arrows, boxes, text, numbered steps, blur, spotlight and crop, every mark still editable.",
+          "Backgrounds, rounded corners and exact sizes for social posts.",
+          "Hide e-mail addresses, card numbers, keys and passwords in one click.",
+          "Pin pictures on top, pick colours, measure, make QR codes."
+        ]
+      },
+      {
+        "title": "Text grab",
+        "items": [
+          "Reads text, QR codes and barcodes on your Mac, with no internet needed.",
+          "Keep line breaks, join into paragraphs or put it all on one line.",
+          "From the screen, a picture file, the clipboard or a frame of a recording."
+        ]
+      },
+      {
+        "title": "Recording",
+        "items": [
+          "Small files from the start, and Shrink a Video for the ones you already have.",
+          "Pause, restart and crash-safe files; GIFs and sound-only recordings.",
+          "Camera bubble, click ripples, keys shown, drawing on screen.",
+          "An editor to trim, cut, speed up and zoom in automatically where you clicked."
+        ]
+      },
+      {
+        "title": "Automation",
+        "items": [
+          "grabwell-capture:// links for scripts and Shortcuts.",
+          "Uploads to your own services (ShareX .sxcu files work) or S3-compatible storage, only when you set them up."
+        ]
+      }
     ]
   },
   {
@@ -42,25 +62,41 @@
     "requires": "macOS 14 or later",
     "extraNote": "The browser extensions are in the same release: the Chrome, Edge, Brave and Vivaldi one as a .zip, the Firefox one as an .xpi. Safari's is inside the app. INSTALL.txt walks through adding them.",
     "sections": [
-      {"title": "Fast downloads that don't start over", "items": [
-        "Several connections per file; fast ones take over from slow ones.",
-        "Pause and resume any time, even after quitting, a restart or a crash.",
-        "Lost connections retry on their own; expired links can be refreshed.",
-        "Speed limits for everything or for one download."]},
-      {"title": "Your browser, handed over", "items": [
-        "Extensions for Chrome, Edge, Brave, Vivaldi, Firefox and Safari.",
-        "Takes over the file types you choose and leaves the rest to the browser.",
-        "Download Link, Download Media and Download All Links from the right-click menu.",
-        "Signed-in downloads work, and their cookies are never saved to disk."]},
-      {"title": "Videos and streams", "items": [
-        "A Download video button over players, with a choice of quality or audio only.",
-        "HLS and DASH streams, and about 1,800 sites through the bundled yt-dlp.",
-        "Whole playlists in one go, joined without re-encoding."]},
-      {"title": "Organised and scheduled", "items": [
-        "Categories with their own folders, by file type or by site.",
-        "Queues with limits, days and times; wake the Mac for a scheduled start.",
-        "Site Grabber downloads a whole site, or just its pictures or documents.",
-        "English and 37 more languages."]}
+      {
+        "title": "Fast downloads that don't start over",
+        "items": [
+          "Several connections per file; fast ones take over from slow ones.",
+          "Pause and resume any time, even after quitting, a restart or a crash.",
+          "Lost connections retry on their own; expired links can be refreshed.",
+          "Speed limits for everything or for one download."
+        ]
+      },
+      {
+        "title": "Your browser, handed over",
+        "items": [
+          "Extensions for Chrome, Edge, Brave, Vivaldi, Firefox and Safari.",
+          "Takes over the file types you choose and leaves the rest to the browser.",
+          "Download Link, Download Media and Download All Links from the right-click menu.",
+          "Signed-in downloads work, and their cookies are never saved to disk."
+        ]
+      },
+      {
+        "title": "Videos and streams",
+        "items": [
+          "A Download video button over players, with a choice of quality or audio only.",
+          "HLS and DASH streams, and about 1,800 sites through the bundled yt-dlp.",
+          "Whole playlists in one go, joined without re-encoding."
+        ]
+      },
+      {
+        "title": "Organised and scheduled",
+        "items": [
+          "Categories with their own folders, by file type or by site.",
+          "Queues with limits, days and times; wake the Mac for a scheduled start.",
+          "Site Grabber downloads a whole site, or just its pictures or documents.",
+          "English and 37 more languages."
+        ]
+      }
     ]
   },
   {
@@ -73,23 +109,39 @@
     "shot": "text-editor.png",
     "shotAlt": "Grabwell Text Editor with a Python file and the Function List",
     "sections": [
-      {"title": "Write and edit", "items": [
-        "Tabs, and two views side by side.",
-        "Column selection, multiple carets and a Column Editor.",
-        "Sort, de-duplicate, join, split and trim lines.",
-        "Macros you record once and play back with their own shortcut."]},
-      {"title": "Languages and looks", "items": [
-        "Highlighting and folding for 95 languages, plus your own.",
-        "Eight themes in light and dark, and a Style Configurator for any colour or font."]},
-      {"title": "Find anything", "items": [
-        "Find and Replace with regular expressions, and Mark to highlight every match.",
-        "Find in Files and in Projects, with a results panel.",
-        "Function List, Document Map, Folder as Workspace and Projects."]},
-      {"title": "At home on the Mac", "items": [
-        "Light and Dark Mode, full screen, printing, export to HTML and RTF.",
-        "Many encodings and line endings; a Finder service and a command-line tool.",
-        "Extensions written in JavaScript.",
-        "Opens Notepad++ themes, languages, shortcuts and sessions as they are."]}
+      {
+        "title": "Write and edit",
+        "items": [
+          "Tabs, and two views side by side.",
+          "Column selection, multiple carets and a Column Editor.",
+          "Sort, de-duplicate, join, split and trim lines.",
+          "Macros you record once and play back with their own shortcut."
+        ]
+      },
+      {
+        "title": "Languages and looks",
+        "items": [
+          "Highlighting and folding for 95 languages, plus your own.",
+          "Eight themes in light and dark, and a Style Configurator for any colour or font."
+        ]
+      },
+      {
+        "title": "Find anything",
+        "items": [
+          "Find and Replace with regular expressions, and Mark to highlight every match.",
+          "Find in Files and in Projects, with a results panel.",
+          "Function List, Document Map, Folder as Workspace and Projects."
+        ]
+      },
+      {
+        "title": "At home on the Mac",
+        "items": [
+          "Light and Dark Mode, full screen, printing, export to HTML and RTF.",
+          "Many encodings and line endings; a Finder service and a command-line tool.",
+          "Extensions written in JavaScript.",
+          "Opens Notepad++ themes, languages, shortcuts and sessions as they are."
+        ]
+      }
     ]
   },
   {
@@ -102,22 +154,38 @@
     "shot": "clipboard.png",
     "shotAlt": "The Grabwell Clipboard popup with recent items and a search field",
     "sections": [
-      {"title": "Find anything you copied", "items": [
-        "Text, links, pictures, colours and files, newest first, with previews.",
-        "Words inside pictures and screenshots are searchable too.",
-        "Filters such as type:image, app:safari or date:week."]},
-      {"title": "Paste faster", "items": [
-        "Return pastes into the app you were in; ⇧⌘Return pastes plain text.",
-        "Pins with letter keys, Quick Copy, and a paste queue.",
-        "Snippets with keywords and placeholders."]},
-      {"title": "Private by design", "items": [
-        "Passwords and keys are masked and cleared after 90 seconds.",
-        "Password managers are never recorded; exclude any app.",
-        "Lock the history behind Touch ID; it's encrypted with a key in your Keychain."]},
-      {"title": "Tools for every item", "items": [
-        "Change case, clean links, convert units and currencies, translate.",
-        "Collections, tags and rules that file new copies for you.",
-        "A command-line tool and an MCP server for AI apps (off until you switch it on)."]}
+      {
+        "title": "Find anything you copied",
+        "items": [
+          "Text, links, pictures, colours and files, newest first, with previews.",
+          "Words inside pictures and screenshots are searchable too.",
+          "Filters such as type:image, app:safari or date:week."
+        ]
+      },
+      {
+        "title": "Paste faster",
+        "items": [
+          "Return pastes into the app you were in; ⇧⌘Return pastes plain text.",
+          "Pins with letter keys, Quick Copy, and a paste queue.",
+          "Snippets with keywords and placeholders."
+        ]
+      },
+      {
+        "title": "Private by design",
+        "items": [
+          "Passwords and keys are masked and cleared after 90 seconds.",
+          "Password managers are never recorded; exclude any app.",
+          "Lock the history behind Touch ID; it's encrypted with a key in your Keychain."
+        ]
+      },
+      {
+        "title": "Tools for every item",
+        "items": [
+          "Change case, clean links, convert units and currencies, translate.",
+          "Collections, tags and rules that file new copies for you.",
+          "A command-line tool and an MCP server for AI apps (off until you switch it on)."
+        ]
+      }
     ]
   },
   {
@@ -128,45 +196,73 @@
     "summary": "Play to several speakers together, give each app its own volume, keep the devices you chose when a headset or a call app switches them, and set the brightness of all your screens at once.",
     "requires": "macOS 14.4 or later · Apple silicon",
     "sections": [
-      {"title": "Sound", "items": [
-        "Several speakers at once, including Bluetooth and AirPlay, lined up in time.",
-        "A volume for every app, even above 100%, or its own speaker.",
-        "Device Guard brings your choice back when devices or call apps switch it.",
-        "Equalizer, headphone correction profiles and Audio Units."]},
-      {"title": "Displays", "items": [
-        "One brightness for all screens, with Extra Dim below the lowest level.",
-        "Resolution, refresh rate and sharp HiDPI modes, with 15 seconds to undo.",
-        "Monitor speaker volume and virtual displays."]},
-      {"title": "Control", "items": [
-        "Presets you switch with one click, Now Playing and a sleep timer.",
-        "Volume and brightness keys with finer steps, and your own shortcuts.",
-        "MIDI controllers, a command-line tool, Shortcuts links and an MCP server."]}
+      {
+        "title": "Sound",
+        "items": [
+          "Several speakers at once, including Bluetooth and AirPlay, lined up in time.",
+          "A volume for every app, even above 100%, or its own speaker.",
+          "Device Guard brings your choice back when devices or call apps switch it.",
+          "Equalizer, headphone correction profiles and Audio Units."
+        ]
+      },
+      {
+        "title": "Displays",
+        "items": [
+          "One brightness for all screens, with Extra Dim below the lowest level.",
+          "Resolution, refresh rate and sharp HiDPI modes, with 15 seconds to undo.",
+          "Monitor speaker volume and virtual displays."
+        ]
+      },
+      {
+        "title": "Control",
+        "items": [
+          "Presets you switch with one click, Now Playing and a sleep timer.",
+          "Volume and brightness keys with finer steps, and your own shortcuts.",
+          "MIDI controllers, a command-line tool, Shortcuts links and an MCP server."
+        ]
+      }
     ]
   },
   {
-    "slug": "keycoach",
-    "name": "KeyCoach",
+    "slug": "typing-tutor",
+    "name": "Grabwell Typing Tutor",
     "repo": "typing-tutor",
     "tagline": "Learn to touch type on your Mac, and find out how fast you really are.",
     "summary": "Take a one-minute speed test and share the result, or learn every key from the home row up with short lessons that find your weak spots and drill them for you. 25 typing languages, no account, no ads, and your progress stays on your Mac.",
     "requires": "macOS 14 or later",
     "sections": [
-      {"title": "Speed Test", "items": [
-        "Start typing and the clock starts with your first key.",
-        "Time or word tests, with punctuation and numbers if you like.",
-        "Speed, accuracy and a second-by-second chart; copy your result as an image."]},
-      {"title": "Courses for every key", "items": [
-        "Touch Typing, Junior, Speed Building, Numbers & Symbols, Number Pad and more.",
-        "An on-screen keyboard that shows which finger to use.",
-        "Write your own courses and share them as files."]},
-      {"title": "Practice that finds your weak spots", "items": [
-        "Every slow or missed key is remembered and drilled for you.",
-        "Six typing games and printable certificates.",
-        "Statistics with a keyboard heatmap, and CSV or PDF reports."]},
-      {"title": "For everyone at the Mac", "items": [
-        "Several users, each with their own progress.",
-        "25 typing languages and 13 interface languages, including right-to-left.",
-        "Five themes, including High Contrast."]}
+      {
+        "title": "Speed Test",
+        "items": [
+          "Start typing and the clock starts with your first key.",
+          "Time or word tests, with punctuation and numbers if you like.",
+          "Speed, accuracy and a second-by-second chart; copy your result as an image."
+        ]
+      },
+      {
+        "title": "Courses for every key",
+        "items": [
+          "Touch Typing, Junior, Speed Building, Numbers & Symbols, Number Pad and more.",
+          "An on-screen keyboard that shows which finger to use.",
+          "Write your own courses and share them as files."
+        ]
+      },
+      {
+        "title": "Practice that finds your weak spots",
+        "items": [
+          "Every slow or missed key is remembered and drilled for you.",
+          "Six typing games and printable certificates.",
+          "Statistics with a keyboard heatmap, and CSV or PDF reports."
+        ]
+      },
+      {
+        "title": "For everyone at the Mac",
+        "items": [
+          "Several users, each with their own progress.",
+          "25 typing languages and 13 interface languages, including right-to-left.",
+          "Five themes, including High Contrast."
+        ]
+      }
     ]
   },
   {
@@ -177,17 +273,29 @@
     "summary": "Agents that use apps normally take over your screen. Sidedesk gives agents such as Claude Code, Claude Desktop, Cursor, Codex and any MCP app a separate place on your Mac, where they open apps, look, click, type and scroll while you keep working with your own pointer and keyboard.",
     "requires": "macOS 14.4 or later · Apple silicon",
     "sections": [
-      {"title": "A desk of its own", "items": [
-        "A hidden macOS account with its own screen, pointer, keyboard and clipboard.",
-        "Or a virtual screen next to yours, driven through Accessibility.",
-        "Nothing appears on your screen and you never switch users."]},
-      {"title": "Works with the agents you use", "items": [
-        "An MCP server with 18 tools, a Claude Code plugin and a skill.",
-        "A sidedesk command for scripts.",
-        "A live preview shows what the agent is doing."]},
-      {"title": "Local only", "items": [
-        "Nothing is uploaded; screenshots stay on your Mac.",
-        "One administrator password at setup, then hands-off."]}
+      {
+        "title": "A desk of its own",
+        "items": [
+          "A hidden macOS account with its own screen, pointer, keyboard and clipboard.",
+          "Or a virtual screen next to yours, driven through Accessibility.",
+          "Nothing appears on your screen and you never switch users."
+        ]
+      },
+      {
+        "title": "Works with the agents you use",
+        "items": [
+          "An MCP server with 18 tools, a Claude Code plugin and a skill.",
+          "A sidedesk command for scripts.",
+          "A live preview shows what the agent is doing."
+        ]
+      },
+      {
+        "title": "Local only",
+        "items": [
+          "Nothing is uploaded; screenshots stay on your Mac.",
+          "One administrator password at setup, then hands-off."
+        ]
+      }
     ]
   }
 ]
