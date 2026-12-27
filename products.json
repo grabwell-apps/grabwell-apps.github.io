@@ -333,5 +333,42 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "urdu-publisher",
+    "name": "Grabwell Urdu Publisher",
+    "repo": "urdu-publisher",
+    "tagline": "Urdu desktop publishing on the Mac, with your InPage files.",
+    "summary": "Type beautiful Nastaliq straight onto the page, lay out books, newspapers and posters, and open, edit and save the InPage documents (.inp) you already have, so work goes between Mac and Windows. The InPage keyboard layouts you know work here too, and nothing leaves your Mac.",
+    "requires": "macOS 14 or later · Apple silicon",
+    "shot": "urdu-publisher.png",
+    "shotAlt": "Grabwell Urdu Publisher with a page of Nastaliq and English text",
+    "sections": [
+      {
+        "title": "Writing",
+        "items": [
+          "Urdu, Arabic and Persian in Nastaliq and Naskh, with English and numbers in the same line.",
+          "InPage documents and templates open, edit and save; files from InPage 1 and 2 open too.",
+          "The familiar InPage phonetic and other Urdu keyboards, installable for every app on your Mac.",
+          "Urdu and English spell checking, word suggestions, Find and Replace and Quranic Search."
+        ]
+      },
+      {
+        "title": "Layout",
+        "items": [
+          "Text boxes linked across columns and pages, master pages, facing pages, guides and rulers.",
+          "Paragraph and character style sheets, tabs with leaders, borders, bullets and numbered lists.",
+          "Kashida justification, automatic kerning, text wrap around pictures, tables, index and contents."
+        ]
+      },
+      {
+        "title": "Pictures and output",
+        "items": [
+          "Place, crop, scale and rotate pictures; draw shapes, curves and freehand lines.",
+          "Print with crop marks, tiling and colour separations.",
+          "Save as PDF (also searchable, or with text as outlines), pictures, HTML or ePub, and Collect for Output for the print shop."
+        ]
+      }
+    ]
   }
 ]

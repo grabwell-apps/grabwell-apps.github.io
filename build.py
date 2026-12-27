@@ -63,7 +63,7 @@ def home():
     body = f"""<section class="hero">
   <img class="logo" src="assets/logo.png" alt="Grabwell Utilities logo" width="88" height="88">
   <h1>Free Mac apps that do<br>one job well.</h1>
-  <p>Screenshots, downloads, code, clipboard, sound, typing and more: small, fast apps for your Mac. Free and open
+  <p>Screenshots, downloads, code, clipboard, sound, typing, Urdu publishing and more: small, fast apps for your Mac. Free and open
   source, with no account, no ads and nothing sent anywhere you didn't choose.</p>
   <div class="pills"><span class="pill">Free</span><span class="pill">Open source (MIT)</span><span class="pill">macOS 14 or later</span><span class="pill">Private by default</span></div>
 </section>
