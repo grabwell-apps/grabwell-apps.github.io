@@ -372,10 +372,10 @@
     ]
   },
   {
-    "slug": "toolbox",
-    "name": "Grabwell Toolbox",
-    "repo": "toolbox",
-    "tagline": "Eleven everyday Mac tools in one free menu bar app.",
+    "slug": "powertoys-for-mac",
+    "name": "PowerToys for Mac",
+    "repo": "powertoys-for-mac",
+    "tagline": "PowerToys for your Mac: eleven everyday tools in one free menu bar app.",
     "summary": "Snap windows into zones, bring back whole sets of apps in one step, rename and convert files in batches, preview code and Markdown with a press of Space, find any file the moment you type, see what fills your disk, keep an eye on your Mac and your network, and present with keystrokes, drawing and zoom on screen. Turn on only the tools you want.",
     "requires": "macOS 14 or later · Apple silicon",
     "sections": [
@@ -405,6 +405,7 @@
           "One Settings window with search, every shortcut on one page, backups, a command line and grabwell-toolbox:// links."
         ]
       }
-    ]
+    ],
+    "extraNote": "PowerToys for Mac is an independent project by Grabwell Utilities and is not affiliated with Microsoft; PowerToys is a trademark of Microsoft Corporation."
   }
 ]
