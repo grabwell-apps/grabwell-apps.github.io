@@ -370,5 +370,41 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "toolbox",
+    "name": "Grabwell Toolbox",
+    "repo": "toolbox",
+    "tagline": "Eleven everyday Mac tools in one free menu bar app.",
+    "summary": "Snap windows into zones, bring back whole sets of apps in one step, rename and convert files in batches, preview code and Markdown with a press of Space, find any file the moment you type, see what fills your disk, keep an eye on your Mac and your network, and present with keystrokes, drawing and zoom on screen. Turn on only the tools you want.",
+    "requires": "macOS 14 or later · Apple silicon",
+    "sections": [
+      {
+        "title": "Windows and apps",
+        "items": [
+          "Window Zones: lay out zones on each display and drop windows into them; snap to halves and corners; move and resize any window with ⌃⌘ and a drag.",
+          "Workspaces: save the apps you work with and where their windows go, then open the whole set in one step.",
+          "Windows go back where they belong when you plug in a display, wake the Mac or open an app."
+        ]
+      },
+      {
+        "title": "Files",
+        "items": [
+          "File Tools: batch rename with a live preview and Undo; resize, crop, convert and recolour pictures; new files from templates; checksums.",
+          "Previews: press Space to see code in colour, Markdown with tables, maths and diagrams, CSV, JSON, SVG, 3D models and G-code.",
+          "File Search: find any file by name as you type, and search inside documents and PDFs.",
+          "Disk Space: see what fills your disk, find duplicates, clean junk with the reason for each item, and uninstall apps completely."
+        ]
+      },
+      {
+        "title": "Your Mac and more",
+        "items": [
+          "System Diagnostics: processes, what's holding a file or disk, launch items, drive health, system information and a menu bar monitor.",
+          "Network Tools: a safe hosts editor, a network scanner, traffic per app and a DNS switcher.",
+          "Keep Awake, Pointer Tools (find, spotlight, jump between displays) and Presenter Tools (keystrokes, drawing, zoom, break timer).",
+          "One Settings window with search, every shortcut on one page, backups, a command line and grabwell-toolbox:// links."
+        ]
+      }
+    ]
   }
 ]
