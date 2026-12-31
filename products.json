@@ -445,5 +445,43 @@
       }
     ],
     "extraNote": "RAR archives are opened with the unRAR library under its own licence; the app never creates RAR files."
+  },
+  {
+    "slug": "bootable-usb",
+    "name": "Grabwell Bootable USB",
+    "repo": "bootable-usb",
+    "tagline": "Make bootable USB drives on your Mac, free.",
+    "summary": "Write Linux and other ISOs and disk images, make Windows 10 and 11 installer sticks (even when install.wim is over 4 GB), make macOS installer drives, and build multi-boot drives that hold many ISOs and offer a menu at startup. It only ever writes to the USB drives and SD cards you choose, and every write asks first, naming the drive.",
+    "requires": "macOS 14 or later · Apple silicon",
+    "sections": [
+      {
+        "title": "Write and install",
+        "items": [
+          "ISO, IMG and raw disk images, also compressed (.gz, .bz2, .xz, .zst, .zip), Apple disk images and VHD/VHDX, written byte for byte and read back to check.",
+          "Windows 10 and 11 installer sticks that start any UEFI PC, with an install.wim over 4 GB split the way Microsoft documents.",
+          "Optional Windows Setup answers: skip the Windows 11 TPM, Secure Boot and RAM checks, make a local account, set region and keyboard.",
+          "macOS installer drives from an “Install macOS” app, or download a full installer Apple offers this Mac."
+        ]
+      },
+      {
+        "title": "Multi-boot and drive tools",
+        "items": [
+          "Put many ISO, WIM, IMG, VHD and EFI files on one drive and pick one from a menu at startup, with the free Ventoy boot loader downloaded and checked when you ask.",
+          "Format in exFAT, FAT32 (also over 32 GB), Mac OS Extended, APFS or UDF, in up to four partitions, and restore a used boot drive to normal use.",
+          "Check a stick's real capacity to catch fake sticks, zero a drive, save a drive to an image file, write it back, and clone one drive to others.",
+          "Write the same image to several drives at once."
+        ]
+      },
+      {
+        "title": "Safe and checked",
+        "items": [
+          "Only USB drives and SD cards are listed by default: internal disks, the startup disk and Time Machine disks never are.",
+          "The drive is checked again right before writing, so a stick swapped meanwhile is never written. Cancel is always the default answer.",
+          "MD5, SHA-1, SHA-256 and SHA-512 of any image, with a box to paste the checksum from the download page.",
+          "Paste a download link and the image is downloaded, then opened. No accounts, no analytics."
+        ]
+      }
+    ],
+    "extraNote": "The multi-boot boot loader, Ventoy, is free software under the GNU GPL. It isn't part of the app: it is downloaded from Ventoy's official releases only when you ask for it."
   }
 ]

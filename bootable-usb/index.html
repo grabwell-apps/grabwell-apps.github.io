@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grabwell Bootable USB: free for Mac</title>
+<meta name="description" content="Make bootable USB drives on your Mac, free. Free and open source.">
+<meta property="og:title" content="Grabwell Bootable USB: free for Mac">
+<meta property="og:description" content="Make bootable USB drives on your Mac, free. Free and open source.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grabwell-apps.github.io/bootable-usb/">
+<meta property="og:image" content="https://grabwell-apps.github.io/assets/icons/bootable-usb.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="../"><img src="../assets/logo.png" alt="">Grabwell Utilities</a>
+  <nav class="nav"><a href="../#apps">Apps</a><a href="https://github.com/grabwell-apps/app-requests/discussions/categories/ideas?discussions_q=category%3AIdeas+sort%3Atop">Request an app</a><a class="wide" href="https://github.com/grabwell-apps">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<a class="back" href="../">← All apps</a>
+<section class="product-hero" data-repo="bootable-usb" data-requires="macOS 14 or later · Apple silicon">
+  <img src="../assets/icons/bootable-usb.png" alt="Grabwell Bootable USB icon" width="120" height="120">
+  <div>
+    <h1>Grabwell Bootable USB</h1>
+    <p class="tagline">Make bootable USB drives on your Mac, free.</p>
+    <p class="summary">Write Linux and other ISOs and disk images, make Windows 10 and 11 installer sticks (even when install.wim is over 4 GB), make macOS installer drives, and build multi-boot drives that hold many ISOs and offer a menu at startup. It only ever writes to the USB drives and SD cards you choose, and every write asks first, naming the drive.</p>
+    <div class="actions">
+      <a class="button" id="download" href="https://github.com/grabwell-apps/bootable-usb/releases/latest"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 17h12"/></svg><span>Download from GitHub</span></a>
+      <a class="button secondary" href="https://github.com/grabwell-apps/bootable-usb">Source code</a>
+    </div>
+    <p class="release-meta" id="release-meta">Free · macOS 14 or later · Apple silicon</p>
+  </div>
+</section>
+
+<h2 class="section">Features</h2>
+<div class="features">
+  <div class="feature">
+    <h3>Write and install</h3>
+    <ul><li>ISO, IMG and raw disk images, also compressed (.gz, .bz2, .xz, .zst, .zip), Apple disk images and VHD/VHDX, written byte for byte and read back to check.</li><li>Windows 10 and 11 installer sticks that start any UEFI PC, with an install.wim over 4 GB split the way Microsoft documents.</li><li>Optional Windows Setup answers: skip the Windows 11 TPM, Secure Boot and RAM checks, make a local account, set region and keyboard.</li><li>macOS installer drives from an “Install macOS” app, or download a full installer Apple offers this Mac.</li></ul>
+  </div>
+  <div class="feature">
+    <h3>Multi-boot and drive tools</h3>
+    <ul><li>Put many ISO, WIM, IMG, VHD and EFI files on one drive and pick one from a menu at startup, with the free Ventoy boot loader downloaded and checked when you ask.</li><li>Format in exFAT, FAT32 (also over 32 GB), Mac OS Extended, APFS or UDF, in up to four partitions, and restore a used boot drive to normal use.</li><li>Check a stick&#x27;s real capacity to catch fake sticks, zero a drive, save a drive to an image file, write it back, and clone one drive to others.</li><li>Write the same image to several drives at once.</li></ul>
+  </div>
+  <div class="feature">
+    <h3>Safe and checked</h3>
+    <ul><li>Only USB drives and SD cards are listed by default: internal disks, the startup disk and Time Machine disks never are.</li><li>The drive is checked again right before writing, so a stick swapped meanwhile is never written. Cancel is always the default answer.</li><li>MD5, SHA-1, SHA-256 and SHA-512 of any image, with a box to paste the checksum from the download page.</li><li>Paste a download link and the image is downloaded, then opened. No accounts, no analytics.</li></ul>
+  </div>
+</div>
+<h2 class="section">Install</h2>
+<ol class="steps">
+  <li>Download the <code>.dmg</code> above, open it, and drag <strong>Grabwell Bootable USB</strong> into Applications.</li>
+  <li>Open it. The app is free and isn't signed with a paid Apple Developer ID, so the first time macOS won't open
+  it: go to <strong>System Settings › Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+  <li>That's it. <code>INSTALL.txt</code> in each release has the same steps, and the
+  <a href="https://github.com/grabwell-apps/bootable-usb#readme">guide on GitHub</a> explains every feature.</li>
+</ol>
+<p class="note">The multi-boot boot loader, Ventoy, is free software under the GNU GPL. It isn&#x27;t part of the app: it is downloaded from Ventoy&#x27;s official releases only when you ask for it.</p>
+<section id="files-section" hidden>
+  <h2 class="section">Files in the latest release</h2>
+  <ul class="files" id="files"></ul>
+  <p class="note"><code>SHA256SUMS.txt</code> lets you check the files: <code>shasum -a 256 -c SHA256SUMS.txt</code>.
+  Older versions are on the <a href="https://github.com/grabwell-apps/bootable-usb/releases">releases page</a>.</p>
+</section>
+<script src="../assets/app.js" defer></script>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <span>Grabwell Utilities: free, open-source Mac apps. No accounts, no ads, no tracking.</span>
+  <span><a href="https://github.com/grabwell-apps">GitHub</a> · <a href="https://github.com/grabwell-apps/app-requests/discussions/categories/ideas?discussions_q=category%3AIdeas+sort%3Atop">Request an app</a></span>
+</div></footer>
+</body>
+</html>
