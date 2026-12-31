@@ -407,5 +407,43 @@
       }
     ],
     "extraNote": "PowerToys for Mac is an independent project by Grabwell Utilities and is not affiliated with Microsoft; PowerToys is a trademark of Microsoft Corporation."
+  },
+  {
+    "slug": "archiver",
+    "name": "Grabwell Archiver",
+    "repo": "archiver",
+    "tagline": "Open, browse, create and convert archives on your Mac, free.",
+    "summary": "ZIP, 7z, RAR, tar, gzip, xz, zstd, ISO, Apple Archive, disk images and more: look inside without unpacking, take out just what you need, add or rename files in place, and make encrypted 7z and ZIP archives. Everything works from Finder too, with a right-click menu, Quick Look previews and Spotlight search inside archives.",
+    "requires": "macOS 14 or later · Apple silicon",
+    "sections": [
+      {
+        "title": "Open and extract",
+        "items": [
+          "Double-click to unpack with smart folders: one item comes out as is, many go into a folder.",
+          "Opens ZIP, 7z, RAR (every version, with passwords and multi-part sets), tar, gzip, bzip2, xz, zstd, ISO, disk images, comic book archives and more.",
+          "Browse an archive like a folder, preview files, and open archives inside archives in place.",
+          "Edit a file inside an archive and save: the archive is updated."
+        ]
+      },
+      {
+        "title": "Create and protect",
+        "items": [
+          "Make ZIP, 7z, tar and Apple Archive files with presets, compression levels and splitting into parts.",
+          "AES-256 encryption for 7z (file names hidden too) and ZIP, with a strength meter and a password generator.",
+          "Saved passwords stay in your Keychain behind Touch ID and are tried for you when an archive is locked.",
+          "Add, delete, rename and move files inside ZIP, 7z and tar archives, with Undo."
+        ]
+      },
+      {
+        "title": "Finder and more",
+        "items": [
+          "A Finder right-click menu and toolbar button, Services, Quick Look previews of what's inside, and Spotlight finding an archive by a file in it.",
+          "Test archives, check checksums, rescue what's readable from a damaged ZIP, and convert one archive type into another.",
+          "Shortcuts actions, AppleScript, a command-line tool and scheduled archiving for dated backups.",
+          "A Drop Bar for quick extract and compress, a menu bar icon, a job list, and an Assistant that walks you through a task."
+        ]
+      }
+    ],
+    "extraNote": "RAR archives are opened with the unRAR library under its own licence; the app never creates RAR files."
   }
 ]
