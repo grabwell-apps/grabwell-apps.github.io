@@ -483,5 +483,51 @@
       }
     ],
     "extraNote": "The multi-boot boot loader, Ventoy, is free software under the GNU GPL. It isn't part of the app: it is downloaded from Ventoy's official releases only when you ask for it."
+  },
+  {
+    "slug": "pdf-toolbox",
+    "name": "Grabwell PDF Toolbox",
+    "repo": "pdf-toolbox",
+    "tagline": "Everything you do with PDFs, in one free Mac app.",
+    "summary": "Read, search and present PDFs; merge, split, organise and compress them; comment, fill and design forms, sign, redact, compare and edit the page itself; make scans searchable, convert to and from Office, check PDF/A, and measure drawings to scale. It all happens on your Mac, including the AI tools, which use Apple's on-device model.",
+    "requires": "macOS 14 or later · Apple silicon · AI tools: macOS 26 with Apple Intelligence",
+    "sections": [
+      {
+        "title": "Read and organise",
+        "items": [
+          "Tabs, every page layout, search across open files or a whole folder, a text view that reflows to the window, a reading ruler, slideshows and reading aloud.",
+          "A page grid to drag, delete, copy and paste pages between documents; rotate, crop, insert, extract and replace pages, with undo.",
+          "Merge with bookmarks and a contents page; split by page count, size, bookmarks, blank pages or text that changes; booklets, posters and several pages per sheet.",
+          "Passwords and permissions with up to 256-bit AES, changed or removed only with the right password."
+        ]
+      },
+      {
+        "title": "Comment, fill and sign",
+        "items": [
+          "Highlights, notes, text boxes, shapes, stamps and voice notes, with replies, review status and a comment summary; export for other PDF apps.",
+          "Fill any form with checked dates and totals, turn flat or scanned forms into real fields, and design forms with every field type; scripts run in a restricted engine.",
+          "Sign with a drawn, typed or scanned signature, or sign and certify with a digital ID, a timestamp and long-term validation. Every signature is checked when a document opens.",
+          "Measure lengths, areas, volumes, counts and angles to scale, with the scale read from the drawing, totals, a legend and CSV export."
+        ]
+      },
+      {
+        "title": "Scan, convert and protect",
+        "items": [
+          "Make scans searchable in about 100 languages, clean and straighten them, and make files smaller with JBIG2, CCITT or layered compression.",
+          "Export to Word, Excel, PowerPoint, EPUB, pictures and more with its own engine; make PDFs from Office, Pages, Numbers and Keynote files, pictures, web pages and e-mails.",
+          "Redact for good, with a check of every page, and remove hidden information; compare two versions word by word or pixel by pixel.",
+          "Batch Actions, automations and watch folders for many files at once; PDF/A, PDF/X and PDF/UA checks and conversion."
+        ]
+      },
+      {
+        "title": "Private by design",
+        "items": [
+          "Documents never leave your Mac. No accounts, no analytics.",
+          "The AI tools (questions with page links, summaries, translation, typed commands like “rotate pages 2–4”) use Apple's on-device model: nothing is uploaded.",
+          "The app goes online only to check for updates (can be turned off), to download OCR languages you pick, and to reach a timestamp server when you sign, after asking."
+        ]
+      }
+    ],
+    "extraNote": "Text recognition and black-and-white compression use Tesseract, Leptonica and jbig2enc under their own open-source licences (Apache-2.0 and BSD), listed in the app's Help."
   }
 ]
