@@ -373,6 +373,7 @@
   },
   {
     "slug": "powertoys-for-mac",
+    "ownSite": true,
     "name": "PowerToys for Mac",
     "repo": "powertoys-for-mac",
     "tagline": "PowerToys for your Mac: eleven everyday tools in one free menu bar app.",

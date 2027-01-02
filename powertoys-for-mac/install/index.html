@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install PowerToys for Mac: step-by-step guide</title>
+<meta name="description" content="How to download, open and set up PowerToys for Mac, including the one-time Open Anyway step and the permissions each tool needs.">
+<link rel="canonical" href="https://grabwell-apps.github.io/powertoys-for-mac/install/">
+<meta property="og:site_name" content="PowerToys for Mac">
+<meta property="og:title" content="Install PowerToys for Mac: step-by-step guide">
+<meta property="og:description" content="How to download, open and set up PowerToys for Mac, including the one-time Open Anyway step and the permissions each tool needs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grabwell-apps.github.io/powertoys-for-mac/install/">
+<meta property="og:image" content="https://grabwell-apps.github.io/powertoys-for-mac/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b5fd9">
+<link rel="icon" type="image/png" href="../img/icon-64.png">
+<link rel="apple-touch-icon" href="../img/icon-256.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap top-in">
+  <a class="brand" href="../"><img src="../img/icon-64.png" alt="" width="28" height="28">PowerToys for Mac</a>
+  <nav class="nav" aria-label="Main">
+    <details class="menu"><summary>Tools</summary><div class="menu-list"><a href="../window-zones/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg>Window Zones</a><a href="../workspaces/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 4.5 9-4.5" opacity=".6"/></svg>Workspaces</a><a href="../file-tools/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 11-11"/><path d="m13 7 4 4"/><path d="M18 3v3M16.5 4.5h3M20 9v2M19 10h2M9 3v2M8 4h2"/></svg>File Tools</a><a href="../previews/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>Previews</a><a href="../file-search/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg>File Search</a><a href="../disk-space/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/></svg>Disk Space</a><a href="../system-diagnostics/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6"/></svg>System Diagnostics</a><a href="../network-tools/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l4 9M17 7l-4 9M7.2 6h9.6"/></svg>Network Tools</a><a href="../keep-awake/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg>Keep Awake</a><a href="../pointer-tools/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 3 14 7-6 2-2 6-6-15Z"/><path d="M19 17l2 2M3 21l2-2M20 3l-2 2" opacity=".6"/></svg>Pointer Tools</a><a href="../presenter-tools/"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M17 5.5a4 4 0 0 1 0 5M19.5 3a7.5 7.5 0 0 1 0 10"/></svg>Presenter Tools</a></div></details>
+    <a href="../#screenshots">Screenshots</a>
+    <a href="../install/">Install</a>
+    <a href="../#faq">FAQ</a>
+    <a class="gh" href="https://github.com/grabwell-apps/powertoys-for-mac" aria-label="PowerToys for Mac on GitHub"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span>GitHub</span></a>
+    <a class="btn small" href="https://github.com/grabwell-apps/powertoys-for-mac/releases/latest" data-download><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download</span></a>
+  </nav>
+</div></header>
+<main>
+<section class="tool-hero"><div class="wrap narrow">
+  <p class="crumbs"><a href="../">PowerToys for Mac</a> › Install</p>
+  <h1>Install PowerToys for Mac</h1>
+  <p class="lead">Five minutes from download to your first tool. You need a Mac with Apple silicon and macOS 14 Sonoma or later.</p>
+  <div class="actions"><a class="btn" href="https://github.com/grabwell-apps/powertoys-for-mac/releases/latest" data-download><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download for Mac</span></a>
+  <span class="meta" data-release-meta>Free · macOS 14 or later · Apple silicon</span></div>
+</div></section>
+<section class="sec"><div class="wrap narrow guide">
+  <h2>1. Download and copy the app</h2>
+  <p>Download <code>PowerToys-for-Mac-&lt;version&gt;.dmg</code>, open it, and drag <strong>PowerToys for Mac</strong>
+  into the Applications folder. Then eject the disk image.</p>
+
+  <h2>2. Open it the first time</h2>
+  <p>PowerToys for Mac is free and isn't signed with a paid Apple Developer ID, so the first time you open it macOS says
+  it can't check the app. That's expected. To open it:</p>
+  <ol>
+    <li>Double-click <strong>PowerToys for Mac</strong> in Applications and close the message.</li>
+    <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong>
+    next to PowerToys for Mac. Confirm with your password or Touch ID.</li>
+  </ol>
+  <p>You only do this once. If you prefer Terminal, this does the same:</p>
+  <pre><code>xattr -dr com.apple.quarantine "/Applications/PowerToys for Mac.app"</code></pre>
+  <p class="note">Each release comes with <code>SHA256SUMS.txt</code>, so you can check the download with
+  <code>shasum -a 256 -c SHA256SUMS.txt</code>. The full source code is on
+  <a href="https://github.com/grabwell-apps/powertoys-for-mac">GitHub</a>.</p>
+
+  <h2>3. Pick your tools</h2>
+  <p>The welcome window asks which tools you want (Basic, Recommended or Everything), whether to open at login, and
+  walks you through the permissions those tools need. You can change all of this later in Settings.</p>
+  <figure class="shot wide"><a href="../img/settings-home.png"><img src="../img/settings-home.png" alt="Settings listing every tool with an on/off switch"></a></figure>
+
+  <h2>4. Switch on the Finder and Quick Look extensions</h2>
+  <p>For the Finder right-click menu and the Quick Look previews, switch on the PowerToys for Mac extensions in
+  <strong>System Settings › General › Login Items &amp; Extensions</strong>. Settings › General in the app shows their state.</p>
+
+  <h2>Permissions, and why</h2>
+  <table class="perm">
+    <tr><th>Permission</th><th>Used by</th><th>Why</th></tr>
+    <tr><td>Accessibility</td><td>Window Zones, Workspaces, Pointer Tools</td><td>To move and resize other apps' windows.</td></tr>
+    <tr><td>Input Monitoring</td><td>Pointer Tools, Presenter Tools</td><td>To notice the keys and clicks you use as triggers, and to show keystrokes. Password fields are never shown, and keys are never stored or sent.</td></tr>
+    <tr><td>Screen Recording</td><td>Window Zones, Presenter Tools</td><td>For pinned live copies of windows and for zooming in on the screen. Nothing is recorded to disk unless you save a picture.</td></tr>
+    <tr><td>Full Disk Access</td><td>File Search, Disk Space, System Diagnostics</td><td>To read names and sizes in protected folders. You can pick folders instead.</td></tr>
+    <tr><td>Local Network</td><td>Network Tools</td><td>For the network scanner.</td></tr>
+    <tr><td>Location</td><td>Network Tools</td><td>Only so macOS lets the network meter show your Wi-Fi name. Your location is never read.</td></tr>
+    <tr><td>Notifications</td><td>Several tools</td><td>For finished jobs and the alerts you set up.</td></tr>
+  </table>
+
+  <h2>Updating and uninstalling</h2>
+  <p>The app checks GitHub for new versions (you can turn this off in Settings). To uninstall, quit the app and drag it
+  to the Bin. <strong>Settings › General › Remove All My Data</strong> first also deletes its settings and saved layouts.</p>
+</div></section>
+<section class="band"><div class="wrap band-in">
+  <div><h2>Get every tool, free</h2><p>macOS 14 or later · Apple silicon · MIT licence · no account</p></div>
+  <div class="actions">
+    <a class="btn big light" href="https://github.com/grabwell-apps/powertoys-for-mac/releases/latest" data-download><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download for Mac</span></a>
+    <a class="btn big ghost-light" href="https://github.com/grabwell-apps/powertoys-for-mac"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg><span>Star on GitHub</span></a>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="../"><img src="../img/icon-64.png" alt="" width="28" height="28">PowerToys for Mac</a>
+      <p>Everyday tools for your Mac, in one free menu bar app. Free and open source.</p>
+    </div>
+    <div><h3>Tools</h3><ul><li><a href="../window-zones/">Window Zones</a></li><li><a href="../workspaces/">Workspaces</a></li><li><a href="../file-tools/">File Tools</a></li><li><a href="../previews/">Previews</a></li><li><a href="../file-search/">File Search</a></li><li><a href="../disk-space/">Disk Space</a></li><li><a href="../system-diagnostics/">System Diagnostics</a></li><li><a href="../network-tools/">Network Tools</a></li><li><a href="../keep-awake/">Keep Awake</a></li><li><a href="../pointer-tools/">Pointer Tools</a></li><li><a href="../presenter-tools/">Presenter Tools</a></li></ul></div>
+    <div><h3>Get it</h3><ul>
+      <li><a href="https://github.com/grabwell-apps/powertoys-for-mac/releases/latest">Download</a></li>
+      <li><a href="../install/">Install guide</a></li>
+      <li><a href="https://github.com/grabwell-apps/powertoys-for-mac/blob/main/CHANGELOG.md">What's new</a></li>
+      <li><a href="https://github.com/grabwell-apps/powertoys-for-mac/releases">All versions</a></li>
+    </ul></div>
+    <div><h3>Project</h3><ul>
+      <li><a href="https://github.com/grabwell-apps/powertoys-for-mac">Source code</a></li>
+      <li><a href="https://github.com/grabwell-apps/powertoys-for-mac/issues">Report a bug</a></li>
+      <li><a href="https://github.com/grabwell-apps/powertoys-for-mac/issues/new">Request a feature</a></li>
+      <li><a href="https://github.com/grabwell-apps/powertoys-for-mac/blob/main/LICENSE">MIT licence</a></li>
+    </ul></div>
+    <div><h3>Grabwell Utilities</h3><ul>
+      <li><a href="https://grabwell-apps.github.io/">More free Mac apps</a></li>
+      <li><a href="https://github.com/grabwell-apps/app-requests">Ask for an app</a></li>
+    </ul></div>
+  </div>
+  <p class="fine">© 2026 Grabwell Utilities. PowerToys for Mac is an independent project by Grabwell Utilities and is not affiliated with Microsoft; PowerToys is a trademark of Microsoft Corporation, used here only to say what kind of tools this app offers.</p>
+</div></footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

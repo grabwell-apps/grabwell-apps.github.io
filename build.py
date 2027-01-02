@@ -131,7 +131,9 @@ def product(p):
 
 
 (ROOT / "index.html").write_text(home())
-for p in products:
+# Apps with "ownSite": true have their own site in <slug>/ (made by build_<slug>.py); only their home card is made here.
+made = [p for p in products if not p.get("ownSite")]
+for p in made:
     (ROOT / p["slug"]).mkdir(exist_ok=True)
     (ROOT / p["slug"] / "index.html").write_text(product(p))
-print(f"built index.html and {len(products)} product pages")
+print(f"built index.html and {len(made)} product pages ({len(products) - len(made)} apps have their own site)")
